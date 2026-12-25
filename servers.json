@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "servers": [
+    {
+      "index": 0,
+      "id": "example",
+      "name": "Example SMP",
+      "address": "play.example.com",
+      "icon": "https://hollowlauncher.github.io/<repo>/icons/example.png",
+      "banner": "https://hollowlauncher.github.io/<repo>/banners/example.png",
+      "homescreen": true
+    }
+  ]
+}
