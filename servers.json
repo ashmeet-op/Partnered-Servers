@@ -9,6 +9,15 @@
       "icon": "https://hollowlauncher.github.io/<repo>/icons/example.png",
       "banner": "https://hollowlauncher.github.io/<repo>/banners/example.png",
       "homescreen": true
+    },
+    {
+      "index": 1,
+      "id": "example2",
+      "name": "Example PvP",
+      "address": "pvp.example.com",
+      "icon": "https://hollowlauncher.github.io/<repo>/icons/example2.png",
+      "banner": "https://hollowlauncher.github.io/<repo>/banners/example2.png",
+      "homescreen": false
     }
   ]
 }
