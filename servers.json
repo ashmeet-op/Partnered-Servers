@@ -9,6 +9,15 @@
       "icon": "https://api.mcsrvstat.us/icon/play.bananasmp.net",
       "banner": "https://api.loohpjames.com/serverbanner.png?ip=play.bananasmp.net&name=BananaSMP",
       "homescreen": true
+    },
+    {
+      "index": 1,
+      "id": "fatalmc",
+      "name": "FatalMC",
+      "address": "mc.fatalmc.org",
+      "icon": "https://api.mcsrvstat.us/icon/mc.fatalmc.org",
+      "banner": "https://api.loohpjames.com/serverbanner.png?ip=mc.fatalmc.org&name=FatalMC",
+      "homescreen": false
     }
   ]
 }
