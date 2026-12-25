@@ -3,20 +3,20 @@
   "servers": [
     {
       "index": 0,
-      "id": "example",
-      "name": "Example SMP",
-      "address": "play.example.com",
-      "icon": "https://hollowlauncher.github.io/<repo>/icons/example.png",
-      "banner": "https://hollowlauncher.github.io/<repo>/banners/example.png",
+      "id": "bananasmp",
+      "name": "BananaSMP",
+      "address": "play.bananasmp.net",
+      "icon": "https://api.mcsrvstat.us/icon/play.bananasmp.net",
+      "banner": "https://api.loohpjames.com/serverbanner.png?ip=play.bananasmp.net&name=BananaSMP",
       "homescreen": true
     },
     {
       "index": 1,
-      "id": "example2",
-      "name": "Example PvP",
-      "address": "pvp.example.com",
-      "icon": "https://hollowlauncher.github.io/<repo>/icons/example2.png",
-      "banner": "https://hollowlauncher.github.io/<repo>/banners/example2.png",
+      "id": "fatalmc",
+      "name": "FatalMC",
+      "address": "mc.fatalmc.org",
+      "icon": "https://api.mcsrvstat.us/icon/mc.fatalmc.org",
+      "banner": "https://api.loohpjames.com/serverbanner.png?ip=mc.fatalmc.org&name=FatalMC",
       "homescreen": false
     }
   ]
