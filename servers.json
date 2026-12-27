@@ -18,6 +18,15 @@
       "icon": "https://api.mcsrvstat.us/icon/mc.fatalmc.org",
       "banner": "https://api.loohpjames.com/serverbanner.png?ip=mc.fatalmc.org&name=FatalMC",
       "homescreen": false
+    },
+    {
+      "index": 2,
+      "id": "bharatmc",
+      "name": "BharatMC",
+      "address": "play.bharatmc.net",
+      "icon": "https://api.mcsrvstat.us/icon/play.bharatmc.net",
+      "banner": "https://api.loohpjames.com/serverbanner.png?ip=play.bharatmc.net&name=BharatMC",
+      "homescreen": true
     }
   ]
 }
