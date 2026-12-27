@@ -17,7 +17,7 @@
       "address": "mc.fatalmc.org",
       "icon": "https://api.mcsrvstat.us/icon/mc.fatalmc.org",
       "banner": "https://api.loohpjames.com/serverbanner.png?ip=mc.fatalmc.org&name=FatalMC",
-      "homescreen": false
+      "homescreen": true
     },
     {
       "index": 2,
