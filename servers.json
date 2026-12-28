@@ -27,6 +27,15 @@
       "icon": "https://api.mcsrvstat.us/icon/play.bharatmc.net",
       "banner": "https://api.loohpjames.com/serverbanner.png?ip=play.bharatmc.net&name=BharatMC",
       "homescreen": false
+    },
+    {
+      "index": 3,
+      "id": "rooi",
+      "name": "Rooi Network",
+      "address": "play.rooi.site:25004",
+      "icon": "https://api.mcsrvstat.us/icon/play.rooi.site:25004",
+      "banner": "https://api.loohpjames.com/serverbanner.png?ip=play.rooi.site:25004&name=Rooi%20Network",
+      "homescreen": false
     }
   ]
 }
